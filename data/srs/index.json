@@ -1,7 +1,7 @@
 {
-  "latest": "20261128.txt",
-  "latest_valid_iso": "2026-11-28T00:00:00.000Z",
-  "count": 187,
+  "latest": "20261129.txt",
+  "latest_valid_iso": "2026-11-29T00:00:00.000Z",
+  "count": 188,
   "entries": [
     {
       "file": "20260524.txt",
@@ -1498,6 +1498,14 @@
       "issued_raw": "2026 Nov 28 0030 UTC",
       "valid_raw": "27/2400Z",
       "regions": 2
+    },
+    {
+      "file": "20261129.txt",
+      "date": "20261129",
+      "valid_iso": "2026-11-29T00:00:00.000Z",
+      "issued_raw": "2026 Nov 29 0030 UTC",
+      "valid_raw": "28/2400Z",
+      "regions": 3
     }
   ]
 }
