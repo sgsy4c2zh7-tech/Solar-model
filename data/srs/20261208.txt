@@ -1,0 +1,21 @@
+:Product: Solar Region Summary
+:Issued: 2026 Dec 08 0030 UTC
+# Prepared jointly by the U.S. Dept. of Commerce, NOAA,
+# Space Weather Prediction Center and the U.S. Air Force.
+#
+Joint USAF/NOAA Solar Region Summary
+SRS Number 342 Issued at 0030Z on 08 Dec 2026
+Report compiled from data received at SWO on 07 Dec
+I.  Regions with Sunspots.  Locations Valid at 07/2400Z 
+Nmbr Location  Lo  Area  Z   LL   NN Mag Type
+4584 S10W71   189  0020 Hrx  01   01 Alpha
+4587 S04E09   108  0150 Dai  06   20 Beta-Gamma
+4588 S11E21   097  0120 Cao  08   16 Beta
+4589 S16W66   184  0020 Cro  07   06 Beta
+4590 N15W19   137  0020 Bxo  04   03 Beta
+IA. H-alpha Plages without Spots.  Locations Valid at 07/2400Z Dec
+Nmbr  Location  Lo
+None
+II. Regions Due to Return 08 Dec to 10 Dec
+Nmbr Lat    Lo
+4579 N15    008
