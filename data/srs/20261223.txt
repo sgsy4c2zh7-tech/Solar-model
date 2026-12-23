@@ -1,0 +1,18 @@
+:Product: Solar Region Summary
+:Issued: 2026 Dec 23 0030 UTC
+# Prepared jointly by the U.S. Dept. of Commerce, NOAA,
+# Space Weather Prediction Center and the U.S. Air Force.
+#
+Joint USAF/NOAA Solar Region Summary
+SRS Number 357 Issued at 0030Z on 23 Dec 2026
+Report compiled from data received at SWO on 22 Dec
+I.  Regions with Sunspots.  Locations Valid at 22/2400Z 
+Nmbr Location  Lo  Area  Z   LL   NN Mag Type
+4593 S15W36   316  0050 Bxi  04   07 Beta
+IA. H-alpha Plages without Spots.  Locations Valid at 22/2400Z Dec
+Nmbr  Location  Lo
+4592  N17W70   350
+4594  N13W07   287
+II. Regions Due to Return 23 Dec to 25 Dec
+Nmbr Lat    Lo
+4590 N15    156
