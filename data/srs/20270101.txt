@@ -1,0 +1,24 @@
+:Product: Solar Region Summary
+:Issued: 2027 Jan 01 0030 UTC
+# Prepared jointly by the U.S. Dept. of Commerce, NOAA,
+# Space Weather Prediction Center and the U.S. Air Force.
+#
+Joint USAF/NOAA Solar Region Summary
+SRS Number 1 Issued at 0030Z on 01 Jan 2027
+Report compiled from data received at SWO on 31 Dec
+I.  Regions with Sunspots.  Locations Valid at 31/2400Z 
+Nmbr Location  Lo  Area  Z   LL   NN Mag Type
+4598 N17W50   211  0020 Cro  06   03 Beta
+4600 N07E04   158  0080 Hsx  03   01 Alpha
+4601 N07E19   143  0010 Hrx  01   01 Alpha
+4602 N16E24   138  0020 Cro  03   05 Beta
+4603 S03E46   116  0070 Hsx  02   01 Alpha
+4604 S12W10   172  0020 Cro  04   03 Beta
+IA. H-alpha Plages without Spots.  Locations Valid at 31/2400Z Dec
+Nmbr  Location  Lo
+4596  N04W90   252
+4597  S09W30   191
+4599  S04W15   177
+II. Regions Due to Return 01 Jan to 03 Jan
+Nmbr Lat    Lo
+None
