@@ -1,7 +1,7 @@
 {
-  "latest": "20270101.txt",
-  "latest_valid_iso": "2027-01-01T00:00:00.000Z",
-  "count": 220,
+  "latest": "20270102.txt",
+  "latest_valid_iso": "2027-01-02T00:00:00.000Z",
+  "count": 221,
   "entries": [
     {
       "file": "20260524.txt",
@@ -1761,6 +1761,14 @@
       "valid_iso": "2027-01-01T00:00:00.000Z",
       "issued_raw": "2027 Jan 01 0030 UTC",
       "valid_raw": "31/2400Z",
+      "regions": 6
+    },
+    {
+      "file": "20270102.txt",
+      "date": "20270102",
+      "valid_iso": "2027-01-02T00:00:00.000Z",
+      "issued_raw": "2027 Jan 02 0030 UTC",
+      "valid_raw": "01/2400Z",
       "regions": 6
     }
   ]
